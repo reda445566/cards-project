@@ -1,0 +1,81 @@
+*{
+
+ 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    scroll-behavior: smooth;
+/
+}
+
+body{
+
+    background: rgba(0, 0, 0, 0.925);
+    color:#fff;
+}
+
+.header{
+
+    border: 4px solid #ffffff27;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+
+}
+
+.btn{
+
+
+    
+    margin-right:7px ;
+    width: 66px;
+    height: 40px;
+    padding-top: 6px;
+    background-color: blueviolet;
+}
+.btn:hover{
+   transform: scale(1.1);
+}
+
+.input{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+ display: flex;
+    justify-content: space-between;
+    text-align: center;
+    
+
+}
+
+.but {
+  display: flex;
+  gap: 16px; /* مسافة بين الأزرار */
+  margin-top: 20px;
+}
+
+/* .cards1{
+
+    background-color: darkblue;
+    border-radius: 8px;
+    width: 300px;
+    height: 300px;
+    
+} */
+
+.output {
+    display: flex;
+    gap: 20px; /* مسافة بين الكاردات */
+    flex-wrap: wrap; /* يسمح بنزول الكاردات إذا لم يوجد مساحة كافية */
+}
+
+.cards1 {
+    background: #222;
+    color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 220px;
+    max-width: 260px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
